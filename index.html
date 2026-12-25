@@ -3318,6 +3318,32 @@ html:has(.memoryDialog[open]){overflow:hidden}
 .memoryMotionTools .memoryIcon{opacity:.88;color:#e6ca8f;border-color:#d6b77fb3;background:#12372b22}
 .memoryMotionTools .memoryIcon:hover,.memoryMotionTools .memoryIcon:focus-visible{opacity:1;color:#ffe6b3;border-color:#f0d49b;background:#12372b77}
 .memoryMotionTools .memoryIcon:disabled{opacity:.4;color:#e6ca8f;border-color:#d6b77f88;background:#12372b11}
+
+.christmasMemory h2.memoryScriptTitle{margin-bottom:28px}
+.animationExportProgress{position:absolute;z-index:4;top:15px;left:20px;right:73px;display:grid;gap:5px;pointer-events:none;text-align:left}
+.animationExportProgress progress{display:block;width:100%;height:4px;appearance:none;-webkit-appearance:none;border:0;border-radius:5px;overflow:hidden;background:#e6ca8f33;color:#e6ca8f}
+.animationExportProgress progress::-webkit-progress-bar{background:#e6ca8f33;border-radius:5px}
+.animationExportProgress progress::-webkit-progress-value{background:#e6ca8f;border-radius:5px;transition:width .15s linear}
+.animationExportProgress progress::-moz-progress-bar{background:#e6ca8f;border-radius:5px}
+.animationExportProgress span{font-size:10px;line-height:1.5;letter-spacing:.03em;color:#f4dfb5;text-shadow:0 1px 3px #12372b}
+.animatedGreeting .animationActions button.isReady svg{animation:downloadReadyBounce 1.1s ease-in-out 3}
+@keyframes downloadReadyBounce{0%,22%,54%,100%{transform:translateY(0)}38%{transform:translateY(4px)}70%{transform:translateY(2px)}}
+.mobileSaveDialog{width:min(92vw,540px);max-width:92vw;max-height:90svh;box-sizing:border-box;padding:24px 20px 20px;border:1px solid #c9ad73;border-radius:18px;background:#faf3df;color:#284239;overflow:auto;text-align:left}
+.mobileSaveDialog::backdrop{background:#031c16de;backdrop-filter:blur(5px)}
+.mobileSaveDialog h2{margin:0 40px 12px 0;font-size:20px;font-weight:500;color:#7b3549;border:0;outline:none;line-height:1.5}
+.mobileSaveHint,.mobileSaveResult{font-size:13px;line-height:1.85;margin:10px 0 16px;color:#4e6355}
+.mobileSaveClose{position:absolute;right:10px;top:10px;width:40px;height:40px;padding:11px;display:grid;place-items:center;border:1px solid #bda16d66;border-radius:50%;color:#84683c;background:transparent;box-shadow:none}
+.mobileSaveClose svg{display:block;width:18px;height:18px}
+.mobileSaveMedia:empty{display:none}
+.mobileSaveMedia img,.mobileSaveMedia video{display:block;max-width:100%;width:100%;max-height:52svh;object-fit:contain;border-radius:8px;background:#16382e}
+.mobileSaveMedia img{-webkit-touch-callout:default!important;-webkit-user-select:auto!important;user-select:auto!important;touch-action:pan-y}
+.mobileSaveActions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.mobileSaveActions button,.mobileSaveActions a{display:flex;justify-content:center;align-items:center;min-height:44px;padding:8px 12px;border:1px solid #bda16d88;border-radius:8px;background:transparent;color:#345345;font:inherit;font-size:13px;line-height:1.5;text-decoration:none;box-shadow:none;cursor:pointer}
+.mobileSaveActions [data-save="share"]{background:#7b3549;border-color:#7b3549;color:#fff3df}
+.mobileSaveDialog [hidden]{display:none!important}
+.mobileSaveDialog button:focus-visible,.mobileSaveDialog a:focus-visible{outline:2px solid #b6975c;outline-offset:2px}
+html:has(#mobileSaveDialog[open]){overflow:hidden}
+@media(prefers-reduced-motion:reduce){.animatedGreeting .animationActions button.isReady svg{animation:none}}
 </style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20x%3D%2227%22%20y%3D%2247%22%20width%3D%2210%22%20height%3D%2213%22%20rx%3D%222%22%20fill%3D%22%23aa7950%22%2F%3E%3Cpath%20d%3D%22M32%207L16%2028H23L10%2043H19L5%2056Q32%2063%2059%2056L45%2043H54L41%2028H48Z%22%20fill%3D%22%2331764f%22%2F%3E%3Cpath%20d%3D%22M16%2028Q32%2035%2048%2028M10%2043Q32%2051%2054%2043%22%20fill%3D%22none%22%20stroke%3D%22%23fff4db%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M32%201L34%207L41%207L36%2011L38%2017L32%2013L26%2017L28%2011L23%207H30Z%22%20fill%3D%22%23ecc572%22%2F%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2224%22%20r%3D%223%22%20fill%3D%22%23d9828c%22%2F%3E%3Ccircle%20cx%3D%2238%22%20cy%3D%2238%22%20r%3D%223%22%20fill%3D%22%23ecc572%22%2F%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2251%22%20r%3D%223%22%20fill%3D%22%23d9828c%22%2F%3E%3C%2Fsvg%3E"><style>.saveActions{flex-wrap:wrap}</style><style>#detail.treeDetail .greetingBackdrop{position:absolute;inset:0;pointer-events:none;z-index:0;border-radius:inherit;overflow:hidden}#detail.treeDetail .greetingBackdrop>svg{display:block;width:100%;height:100%}#detail.treeDetail .detailArtwork,#detail.treeDetail .detailCaption{position:relative;z-index:1}</style><style>#detail.treeDetail .detailShare{left:54px}</style><script>
 (() => {
  const root=document.documentElement;
@@ -3346,7 +3372,7 @@ html:has(.memoryDialog[open]){overflow:hidden}
  <div class="memoryInner">
   <p class="memoryEyebrow">OUR CHRISTMAS, TOGETHER</p>
   <h2 id="christmasMemoryTitle" class="memoryScriptTitle">Merry Christmas</h2>
-  <p class="memoryDate">2026.12.23｜把這晚的快樂，好好收藏。</p>
+  
   <figure class="memoryFigure">
    <div class="memoryVisual"><button class="memoryPhoto" type="button" aria-label="放大十人手繪聖誕合照" aria-haspopup="dialog"><img id="christmasMemoryImage" src="assets/christmas-group.png" alt="十位朋友的手繪Q版聖誕合照，穿著當天服裝，在聖誕樹旁一起比耶、留下紀念。" loading="lazy" decoding="async" width="1536" height="1024"><canvas id="memoryGatheringCanvas" width="1536" height="1024" hidden aria-hidden="true"></canvas></button><div class="memoryMotionTools">
 <button type="button" class="memoryIcon" id="memoryDownload" aria-label="下載手繪合照" title="下載合照照片"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg></button>
@@ -3405,7 +3431,7 @@ html:has(.memoryDialog[open]){overflow:hidden}
 --><dialog id="animatedGreeting" class="animatedGreeting" aria-labelledby="animatedGreetingTitle">
  <header class="animationHeader"><h2 id="animatedGreetingTitle">你的聖誕動態賀卡</h2><button type="button" data-action="close" aria-label="關閉動畫賀卡"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header>
  <div class="animationStage"><canvas width="720" height="1280" role="img" aria-label="角色依飾品高度登梯布置聖誕樹，祝福與暱稱依序出現"></canvas></div>
- <p class="animationStatus" role="status" aria-live="polite"></p>
+ <div class="animationExportProgress" hidden><progress max="100" value="0" aria-label="賀卡影片準備進度"></progress><span>準備中…</span></div><p class="animationStatus" role="status" aria-live="polite"></p>
  <div class="animationActions"><button type="button" data-action="download" aria-label="下載影片" title="下載影片" disabled><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg></button></div>
 </dialog>
 <dialog id="detail" class="treeDetail" aria-labelledby="detailName" aria-describedby="detailWish" tabindex="-1"><button class="detailSave" id="detailSave" type="button" aria-label="儲存這份聖誕祝福圖片" title="儲存圖片"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3V15M7 10L12 15L17 10M5 16V20H19V16"/></svg></button><button class="detailSave detailShare" id="detailShare" type="button" aria-label="預覽與分享動態賀卡" title="動態賀卡"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V3M7 8L12 3L17 8M5 13V21H19V13"/></svg></button><button class="detailClose" id="close" type="button" aria-label="關閉作品"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 6L18 18M18 6L6 18"/></svg></button><div class="detailArtwork"><svg class="cardGreeting" viewBox="0 0 360 100" aria-hidden="true" focusable="false"><text x="180" y="59" text-anchor="middle">Merry Christmas</text><g fill="none" stroke="currentColor" stroke-width="1" opacity=".7"><path d="M56 80Q95 72 144 80M216 80Q265 72 304 80"/><path d="M176 80L180 75L184 80L180 85Z"/></g></svg><div id="detailTree"></div></div><span class="detailDivider" aria-hidden="true"></span><div class="detailCaption"><p id="detailWish"></p><h2 id="detailName" class="cardSignature"></h2><button type="button" class="playGreetingButton" id="playGreetingButton">播放動態賀卡</button></div></dialog>
@@ -4448,12 +4474,28 @@ window.addEventListener('resize',fitGiftArtwork);
   const characterNames = {"小鹿":"xiaolu","grace":"grace","雅哥":"yage","zzh":"zzh","麥弟":"maidi","roger":"roger","zheng":"zheng","老狼":"laolang","凱":"kai","佳怡":"jiayi"};
   function portraitFor(tree) { return characterPortraits[characterIds[tree.id] || characterNames[String(tree.name || "").trim().toLowerCase()]] || null; }
   window.christmasPortraitFor = key => characterPortraits[key] || null;
-  const duration = 10;
+  const duration = 8.6;
   const dialog = document.getElementById('animatedGreeting');
   const canvas = dialog.querySelector('canvas');
   const status = dialog.querySelector('[role="status"]');
   const download = dialog.querySelector('[data-action="download"]');
   const context = canvas.getContext('2d', { alpha: false });
+  const exportHud = dialog.querySelector('.animationExportProgress');
+  const exportBar = exportHud.querySelector('progress');
+  const exportLabel = exportHud.querySelector('span');
+  const lightweightRecording = matchMedia('(pointer: coarse)').matches || /iPhone|iPad|Android/i.test(navigator.userAgent);
+  let lastExportPercent=-1;
+  function showExportProgress(value,label) {
+    exportHud.hidden=false;
+    if(value===null)exportBar.removeAttribute('value');else exportBar.value=value;
+    exportLabel.textContent=label;
+  }
+  function hideExportProgress(){exportHud.hidden=true;}
+  function exportFailed(message) {
+    download.disabled=false;download.dataset.exportUnsupported='true';download.classList.remove('isReady');
+    showExportProgress(0,'目前無法準備影片，點下載查看儲存方式');status.textContent=message;
+  }
+
   let artwork;
   let activeTree;
   let animationFrame;
@@ -4766,7 +4808,13 @@ window.addEventListener('resize',fitGiftArtwork);
       if (token !== generation || !dialog.open) return;
       const time = Math.min(duration, (now - start) / 1000);
       paint(time);
-      if (recording) status.textContent = `正在準備可下載的影片 ${Math.floor(time / duration * 100)}%`;
+      if (recording) {
+        const percent=Math.min(99,Math.floor(time/duration*100));
+        if(percent!==lastExportPercent){
+          lastExportPercent=percent;showExportProgress(percent,`準備下載 ${percent}%`);
+          if(percent%10===0)status.textContent=`正在準備可下載的影片 ${percent}%`;
+        }
+      }
       if (time < duration) animationFrame = requestAnimationFrame(frame);
       else onEnd?.();
     }
@@ -4780,68 +4828,46 @@ window.addEventListener('resize',fitGiftArtwork);
   }
 
   async function record(downloadWhenReady = false) {
-    if (recording || !artwork) return;
-    const mime = supportedMime();
-    if (!mime) {
-      download.disabled = true;
-
-
-      status.textContent = '此瀏覽器可預覽動畫，匯出影片請使用較新版的 Safari 或 Chrome。';
-      play();
-      return;
+    if(recording || !artwork)return;
+    const mime=supportedMime();
+    download.classList.remove('isReady');delete download.dataset.exportUnsupported;
+    if(!mime){
+      download.disabled=false;download.dataset.exportUnsupported='true';hideExportProgress();
+      status.textContent='此瀏覽器可播放賀卡；點下載可查看手機儲存方式。';play();return;
     }
-    recording = true;
-    download.disabled = true;
-
-    download.hidden = false;
-    const token = generation;
-    const chunks = [];
-    try {
+    recording=true;download.disabled=true;download.hidden=false;lastExportPercent=-1;
+    showExportProgress(0,'準備下載 0%');
+    const token=generation,chunks=[];
+    try{
       paint(0);
-      stream = canvas.captureStream(30);
-      recorder = new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: 4000000 });
-      recorder.ondataavailable = event => { if (event.data.size) chunks.push(event.data); };
-      recorder.onerror = () => {
-        recorder.onstop = null;
-        if (recorder.state !== 'inactive') recorder.stop();
-        recording = false;
-        stopFrames();
-        download.disabled = false;
-
-
-        status.textContent = '影片製作失敗，請重試。';
+      stream=canvas.captureStream(lightweightRecording?24:30);
+      recorder=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:lightweightRecording?2800000:4000000});
+      recorder.ondataavailable=event=>{if(event.data.size)chunks.push(event.data);};
+      recorder.onerror=()=>{
+        recorder.onstop=null;if(recorder.state!=='inactive')recorder.stop();
+        recording=false;stopFrames();exportFailed('影片準備失敗，可點下載查看手機儲存方式。');
       };
-      recorder.onstop = () => {
-        stopFrames();
-        recording = false;
-        if (token !== generation) return;
-        download.disabled = false;
-
-
-        const type = recorder.mimeType || mime;
-        const blob = new Blob(chunks, { type });
-        if (!blob.size) {
-          status.textContent = '沒有錄到影片，請重試。';
-          return;
-        }
-        const extension = type.includes('mp4') ? 'mp4' : 'webm';
-        file = new File([blob], `christmas-greeting.${extension}`, { type });
-        if (videoUrl) URL.revokeObjectURL(videoUrl);
-        videoUrl = URL.createObjectURL(file);
-        download.hidden = false;
-
-        status.textContent = extension === 'mp4' ? '影片已準備好，可以下載了。' : '影片完成，格式為 WebM。部分社群平台需使用 MP4，可改用支援 MP4 錄製的瀏覽器。';
-        if (downloadWhenReady) downloadVideo();
+      recorder.onstop=()=>{
+        stopFrames();recording=false;if(token!==generation)return;
+        const type=recorder.mimeType||mime,blob=new Blob(chunks,{type});
+        if(!blob.size){exportFailed('沒有錄到影片，請用 Safari 或 Chrome 重試。');return;}
+        const extension=type.includes('mp4')?'mp4':'webm';
+        file=new File([blob],`christmas-greeting.${extension}`,{type});
+        if(videoUrl)URL.revokeObjectURL(videoUrl);videoUrl=URL.createObjectURL(file);
+        download.disabled=false;download.hidden=false;download.classList.add('isReady');
+        showExportProgress(100,'可以下載了');
+        status.textContent=extension==='mp4'?'影片已準備好，可以下載了。':'影片已準備好；格式為 WebM，使用 Safari 可優先產生 MP4。';
+        setTimeout(()=>{if(generation===token&&!recording)hideExportProgress();},650);
+        if(downloadWhenReady)downloadVideo();
       };
       recorder.start(250);
-      play(() => { if (recorder.state === 'recording') recorder.stop(); });
-    } catch (error) {
-      recording = false;
-      stopFrames();
-      download.disabled = false;
-
-
-      status.textContent = error.message || '影片製作失敗，請重試。';
+      play(()=>{
+        showExportProgress(99,'99%・正在完成影片…');
+        if(recorder.state==='recording')recorder.stop();
+      });
+    }catch(error){
+      if(recorder?.state==='recording'){recorder.onstop=null;recorder.stop();}
+      recording=false;stopFrames();exportFailed(error.message||'影片準備失敗，請改用 Safari 或 Chrome。');
     }
   }
 
@@ -4853,6 +4879,8 @@ window.addEventListener('resize',fitGiftArtwork);
     file = null;
     const token = ++generation;
     status.textContent = '正在準備你的動態賀卡…';
+    delete download.dataset.exportUnsupported;download.classList.remove('isReady');
+    showExportProgress(null,'正在載入圖片與手寫字…');
     download.disabled = true;
 
 
@@ -4871,31 +4899,30 @@ window.addEventListener('resize',fitGiftArtwork);
 
 
       if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        paint(duration);
+        paint(duration);hideExportProgress();
         status.textContent = '點「下載影片」即可準備並下載動畫。';
       } else {
         record();
       }
     } catch (error) {
-      if (token === generation) status.textContent = error.message || '動畫準備失敗，請關閉後重試。';
+      if(token===generation)exportFailed(error.message||'動畫準備失敗，請關閉後重試。');
     }
   };
 
   dialog.querySelector('[data-action="close"]').addEventListener('click', () => dialog.close());
   function downloadVideo() {
-    if (!file || !videoUrl) return;
-    const link = document.createElement('a');
-    link.href = videoUrl;
-    link.download = file.name;
-    document.body.append(link);
-    link.click();
-    link.remove();
+    if(!file)return;
+    download.classList.remove('isReady');
+    window.christmasSaveFile(file,{kind:'video',title:'儲存聖誕賀卡影片'});
   }
-  download.addEventListener('click', () => {
-    if (file) downloadVideo();
+  download.addEventListener('click',()=>{
+    if(download.dataset.exportUnsupported){
+      window.christmasSaveHelp({kind:'video',title:'手機影片儲存方式',note:'目前這個瀏覽器無法準備影片。請從 LINE 的「⋯」選單用 Safari 開啟網站，再點賀卡下載。也可以複製下方網站連結，貼到 Safari 開啟。'});
+    }else if(file)downloadVideo();
     else record(true);
   });
   dialog.addEventListener('close', () => {
+    hideExportProgress();download.classList.remove('isReady');
     generation++;
     if (recorder?.state === 'recording') recorder.stop();
     recording = false;
@@ -4917,6 +4944,7 @@ window.addEventListener('resize',fitGiftArtwork);
     download.disabled = false;
 
 
+    hideExportProgress();download.classList.remove('isReady');
     status.textContent = '影片準備已暫停，請回到此頁點「下載影片」重新準備。';
   });
 })();
@@ -5047,10 +5075,7 @@ document.getElementById('playGreetingButton').addEventListener('click', () => {
   if(flash){ctx.fillStyle=`rgba(255,250,230,${flash})`;ctx.fillRect(0,0,1536,1024);}
  }
  function stop() { cancelAnimationFrame(frame); }
- function savePhoto() {
-  const link=document.createElement('a');link.href=finalImage.src;link.download='Christmas-Together.png';
-  document.body.append(link);link.click();link.remove();
- }
+ function savePhoto() { window.christmasSavePhoto(finalImage.src); }
  async function play() {
   if(busy)return;
   busy=true;replay.disabled=true;
@@ -5086,6 +5111,95 @@ document.getElementById('playGreetingButton').addEventListener('click', () => {
    if(entries.some(entry=>entry.isIntersecting)){observer.disconnect();play();}
   },{threshold:.5});observer.observe(photo);
  }
+})();
+
+</script><script>
+(() => {
+ const mobile = () => matchMedia('(pointer: coarse)').matches || /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);
+ const inLine = () => /Line\//i.test(navigator.userAgent);
+ const ios = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);
+ const cached = new Map();
+ const modal=document.createElement('dialog');modal.id='mobileSaveDialog';modal.className='mobileSaveDialog';
+ modal.setAttribute('aria-labelledby','mobileSaveTitle');
+ modal.innerHTML='<button type="button" class="mobileSaveClose" aria-label="關閉儲存畫面"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><h2 id="mobileSaveTitle"></h2><p class="mobileSaveHint"></p><div class="mobileSaveMedia"></div><div class="mobileSaveActions"><button type="button" data-save="share" hidden>開啟手機儲存選單</button><a data-save="open" target="_blank" rel="noopener" hidden>開啟原始圖片</a><button type="button" data-save="copy">複製網站連結</button></div><p class="mobileSaveResult" role="status" aria-live="polite"></p>';
+ document.body.append(modal);
+ const title=modal.querySelector('h2'),hint=modal.querySelector('.mobileSaveHint'),media=modal.querySelector('.mobileSaveMedia'),result=modal.querySelector('.mobileSaveResult');
+ const share=modal.querySelector('[data-save="share"]'),open=modal.querySelector('[data-save="open"]');
+ let selected,objectURL,previousFocus;
+ const canShare = file => {
+  try{return !!file&&typeof navigator.share==='function'&&typeof navigator.canShare==='function'&&navigator.canShare({files:[file]});}catch{return false;}
+ };
+ function browserHint(){return inLine()?`若 LINE 沒有出現儲存選項，請從 LINE 的「⋯」選單用 ${ios()?'Safari':'Chrome'} 開啟網站，再點下載。`:'若沒有儲存選項，可改用 Safari 或 Chrome 開啟網站。';}
+ function preparePhoto(url){
+  if(cached.has(url))return cached.get(url);
+  const entry={file:null};
+  entry.promise=fetch(url).then(response=>{if(!response.ok)throw new Error('image');return response.blob();}).then(blob=>{entry.file=new File([blob],'Christmas-Together.png',{type:blob.type||'image/png'});return entry.file;});
+  entry.promise.catch(()=>{});cached.set(url,entry);return entry;
+ }
+ function show(options){
+  selected={...options};previousFocus=document.activeElement;
+  if(objectURL)URL.revokeObjectURL(objectURL);objectURL=null;
+  title.textContent=options.title||(options.kind==='video'?'儲存聖誕賀卡影片':'儲存手繪合照');
+  hint.textContent=options.note||((options.kind==='video'?'可使用下方手機儲存選單，選擇儲存影片或儲存到檔案。':'長按下方圖片，選擇「儲存影像」，或使用手機儲存選單。')+' '+browserHint());
+  media.replaceChildren();result.textContent='';
+  let source=options.url;
+  if(options.file){objectURL=URL.createObjectURL(options.file);source=objectURL;}
+  if(source){
+   const element=document.createElement(options.kind==='video'?'video':'img');
+   if(options.kind==='video'){element.controls=true;element.playsInline=true;element.setAttribute('webkit-playsinline','');element.preload='metadata';}
+   else {element.alt='長按儲存這張聖誕手繪合照';element.draggable=false;}
+   element.src=source;media.append(element);
+  }
+  share.hidden=!canShare(options.file);
+  open.hidden=options.kind==='video'||!source;
+  if(!open.hidden)open.href=options.url||source;
+  if(!modal.open)modal.showModal();
+  return selected;
+ }
+ function desktopSave(file,url,name){
+  const source=file?URL.createObjectURL(file):url;
+  if(!source)return;
+  const link=document.createElement('a');link.href=source;link.download=name||file?.name||'Christmas-Together.png';
+  document.body.append(link);link.click();link.remove();
+  if(file)setTimeout(()=>URL.revokeObjectURL(source),60000);
+ }
+ function save(file,options={}){
+  const config={...options,file,kind:options.kind||(file?.type.startsWith('video/')?'video':'image')};
+  if(!mobile()){desktopSave(file,options.url,options.name);return;}
+  if(canShare(file)){
+   // This call stays in the original click, with no network wait before it.
+   navigator.share({files:[file]}).catch(error=>{if(error.name!=='AbortError')show(config);});
+  }else show(config);
+ }
+ window.christmasSaveFile=save;
+ window.christmasSaveHelp=show;
+ window.christmasSavePhoto=url=>{
+  const entry=preparePhoto(url);
+  if(entry.file){save(entry.file,{kind:'image',url,title:'儲存手繪合照'});return;}
+  if(!mobile()){desktopSave(null,url,'Christmas-Together.png');return;}
+  const config=show({kind:'image',url,title:'儲存手繪合照'});
+  entry.promise.then(file=>{if(selected===config&&modal.open){selected.file=file;share.hidden=!canShare(file);}}).catch(()=>{if(selected===config)result.textContent='可先長按圖片儲存，或改用 Safari 開啟。';});
+ };
+ const photo=document.getElementById('christmasMemoryImage');
+ if(photo)preparePhoto(photo.src);
+ share.addEventListener('click',()=>{
+  if(!selected?.file||!canShare(selected.file))return;
+  navigator.share({files:[selected.file]}).catch(error=>{if(error.name!=='AbortError')result.textContent=browserHint();});
+ });
+ modal.querySelector('[data-save="copy"]').addEventListener('click',async()=>{
+  const url=new URL(location.href);url.search='';url.hash=selected?.kind==='video'?'forest':'memories';
+  try{
+   if(navigator.clipboard?.writeText)await navigator.clipboard.writeText(url.href);
+   else {const input=document.createElement('textarea');input.value=url.href;document.body.append(input);input.select();const copied=document.execCommand('copy');input.remove();if(!copied)throw new Error('copy');}
+   result.textContent=`已複製，貼到 ${ios()?'Safari':'Chrome'} 開啟後再儲存。`;
+  }catch{result.textContent='請從瀏覽器選單複製網站網址，再用 Safari 或 Chrome 開啟。';}
+ });
+ modal.querySelector('.mobileSaveClose').addEventListener('click',()=>modal.close());
+ modal.addEventListener('close',()=>{
+  const player=media.querySelector('video');if(player){player.pause();player.removeAttribute('src');player.load();}
+  media.replaceChildren();if(objectURL)URL.revokeObjectURL(objectURL);objectURL=null;selected=null;
+  if(previousFocus?.isConnected)previousFocus.focus({preventScroll:true});
+ });
 })();
 
 </script></body></html>
